@@ -342,3 +342,5 @@ jobs:
             out/Tailscale-zh-${{ env.VERSION }}.apk
             out/Tailscale-zh-${{ env.VERSION }}-setup.exe
             out/SHA256SUMS.txt
+
+# fork 构建触发（内容无改动）
