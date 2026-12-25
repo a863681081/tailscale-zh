@@ -33,17 +33,17 @@ for _stream in (sys.stdout, sys.stderr):
         pass
 
 # ---- 目标版本常量（换 Tailscale 版本时必须同步更新） ----
-TS_VERSION = "1.106.4"
+TS_VERSION = "1.106.6"
 
-# 官方 tailscale-setup-1.106.4-amd64.msi 中 ClientGUIx64（= tailscale-ipn.exe）
-ORIG_SHA256 = "ed7e0bae8a158ba40445105bff78b75c9513c6320a59012fc0df5fdd0b1af665"
-ORIG_SIZE = 29764088
+# 官方 tailscale-setup-1.106.6-amd64.msi 中 tailscale-ipn.exe（1.106.4 的 MSI 里叫 ClientGUIx64）
+ORIG_SHA256 = "a79c78b2e193d157ce5c3d073cdc8cf3dbcdc32cb272be634eb2c63918f7865b"
+ORIG_SIZE = 29770232
 
 # 用 tools/zh_win.tsv 打补丁后的确定性产物
 # （v8 对照表：139 条生效 = 保长 120 + 扩容 19；改动汉化表后此值必须同步更新）
 # v8：去掉与 ipn.State 状态名表共用字节的 "Stopped"；补丁器识别存进内存的字符串长度，
 #     不再把 services.findSSH 里的 "OpenSSH" 当成 "Open" 改坏。
-OUT_SHA256 = "e8e77361aa8027b248ab03d26cda52d89912c54df647b392ded5b0c6559c0c2c"
+OUT_SHA256 = "ebed463db17fc44ff50b395ec100afa5ee793f575fd6472a27c189b8fbf55191"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATCHER = os.path.join(HERE, "patch_zh.py")

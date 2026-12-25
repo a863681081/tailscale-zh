@@ -23,8 +23,8 @@ android {
     minSdk = 26
     targetSdk = providers.gradleProperty("androidApiLevel").get().toInt()
 
-    versionCode = 110600104
-    versionName = "1.106.4"
+    versionCode = 110600107
+    versionName = "1.106.7"
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
     ndk {

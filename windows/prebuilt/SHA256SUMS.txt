@@ -1,2 +1,2 @@
-2c2ba66435674cdd885b1ab797495ba42611207f911a09cbdc774fbbe697594a  install_zh.bat
-e8e77361aa8027b248ab03d26cda52d89912c54df647b392ded5b0c6559c0c2c  tailscale-ipn.zh.exe
+ef85b5bef43f8c7d08b993d92b7f2d8cc2a3d36a96c1c35665b4762dafb6bea4  install_zh.bat
+ebed463db17fc44ff50b395ec100afa5ee793f575fd6472a27c189b8fbf55191  tailscale-ipn.zh.exe

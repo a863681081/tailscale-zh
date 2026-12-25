@@ -1,5 +1,19 @@
 本页**同时挂着 Windows 与 Android 两个安装包**，按需下载即可（由同一次发版流水线一起构建发布，附 `SHA256SUMS.txt`）。
 
+> 🆕 **2026-12-25 跟进到 v1.106.7（Android / Go 核心）+ 官方 1.106.6（Windows）**
+>
+> Android：Go 核心依赖 `tailscale.com v1.106.4 → v1.106.7`（官方 2026-12-16 发布的正式版）；
+> 官方 tailscale-android 1.106 分支这一段只有 `go.mod` / `go.sum` 变更，
+> Kotlin 界面层、资源与汉化文案未动，无需重新移植。versionName `1.106.7` / versionCode `110600107`。
+> Windows：官方稳定通道 Windows 安装包最新仍是 **1.106.6**（1.106.7 官方尚未发 Windows MSI），
+> 汉化补丁重做到官方 1.106.6 的 `tailscale-ipn.exe`：v8 补丁器 + 139 条表命中与 1.106.4 一致
+> （保长 119 + 扩容 19，未处理 1 条 `Connection State`，REJECT / WARN 逐条一致），
+> 随包 MSI、版本预检（29,770,232 字节）、哈希闸门全部同步；对外资产名按发版版本号
+> `Tailscale-zh-1.106.7-setup.exe` / `Tailscale-zh-1.106.7.apk`。
+>
+> ⚠️ Windows 端**必须先卸载旧版 1.106.4** 再装新版（版本一致性检查会拒绝混装）；
+> Android 端沿用同一固定调试密钥签名，可直接覆盖安装升级。
+
 > 🆕 **2026-12-08 双端升级到 v1.106.4**（官方 2026-12-04 发布）
 >
 > Windows：官方新增 WinUI 3 窗口界面（英文、无法二进制汉化），安装包以 MSI 属性
